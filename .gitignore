@@ -1,0 +1,27 @@
+# Publish only the application and its build inputs.
+/*
+!/.gitignore
+!/.npmrc
+!/README.md
+!/AGENTS.md
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/vercel.json
+!/playwright.config.ts
+!/mobile-runtime.lock.json
+!/src/
+!/public/
+!/scripts/
+!/tests/
+!/worker/
+!/.openai/
+/.openai/*
+!/.openai/hosting.json
+node_modules/
+.env
+.env.*
+.vercel/
+*.log
