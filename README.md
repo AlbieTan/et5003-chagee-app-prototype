@@ -1,135 +1,155 @@
-# CHAGEE Atelier + For Business
+# CHAGEE Atelier + Corporate
 
-Clickable local assessment prototype for the two proposed China journeys. Everyday products use illustrative RMB prices; Atelier prices and Corporate quotations remain blank. No live order, reservation, email, contract, delivery or payment is sent or created. State is kept in memory for the current browser session and clears on refresh.
+A student consulting project and interactive prototype exploring two proposed additions to CHAGEE's China customer experience: tea-and-dessert visits at selected outlets, and coordinated refreshments for businesses. Both sit alongside the familiar Pickup, Delivery, Orders and Me journeys.
 
-## Open the prototype
+[Explore the live demo](https://et5003-chagee-app-prototype.vercel.app) · [Try Atelier](https://et5003-chagee-app-prototype.vercel.app/?journey=atelier) · [Try Corporate](https://et5003-chagee-app-prototype.vercel.app/?journey=business) · [Demo walkthrough](#try-the-demo)
 
-- Shared home: http://localhost:4188/
-- Atelier landing: http://localhost:4188/?journey=atelier
-- Corporate landing: http://localhost:4188/?journey=business
+Independent academic project for NTU's ET5003 module. This project is not commissioned, endorsed or operated by CHAGEE.
 
-The current preview is running. To reopen another day, run `npm run dev -- --host 0.0.0.0 --port 4188 --strictPort` in this folder. `npm run build` creates the static client in `dist/client` and the template's Sites-ready Worker. No deployment has been performed.
+**Status:** Working interactive prototype, published on Vercel. Atelier prices and Corporate quotations are intentionally blank.
 
-The downloadable ZIP also includes a prebuilt version. After extracting, `node serve-preview.mjs` serves it locally using Node.js alone, with no dependency install or network access. `Start-Preview.ps1` provides the same launcher on Windows. The preview server is bound to the local computer only. Do not use the same port as an already running preview.
+## Project focus
 
-## Presentation paths
+The prototype supports the group's opportunity case and business proposal for CHAGEE China. It makes the proposed customer journeys tangible: how someone could discover a tea-and-dessert pairing, plan an outlet visit, or specify refreshments for a workplace event.
 
-**Atelier:** Home → Atelier → Find your Atelier → select a sample outlet → choose Plate, Board or optional session → customise → select date/time → review → save demo request → Orders.
+The concept explores whether existing outlets could serve additional consumption occasions. More spending per visit, recurring corporate demand and improved use of store capacity are proposed business outcomes, not measured results from this demo.
 
-**Corporate:** Home → For Business → choose Meeting Tea Box, Office Tea Table or Atelier Team Session → event requirements → review → save demo enquiry → Orders → open request → Plan a similar event.
+## Prototype snapshots
 
-Use “Use a sample event” to demonstrate the corporate form quickly. Sample details are fictional and may be edited. Weekly/monthly choices are requests for recurring arrangements; they do not activate subscriptions. The fulfilment outlet remains unassigned until reviewed. The requested time is not a guaranteed delivery or confirmed table.
+<table>
+  <tr>
+    <th>Shared home</th>
+    <th>Atelier pairings</th>
+    <th>Corporate packages</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/home.png" width="240" alt="CHAGEE concept home with Pickup, Delivery, Atelier and Corporate entry points"></td>
+    <td><img src="docs/images/atelier-menu.png" width="240" alt="Atelier menu showing the Tea Pairing Plate and Tea Discovery Board for Two with prices blank"></td>
+    <td><img src="docs/images/corporate-packages.png" width="240" alt="Corporate menu showing Meeting Tea Box, Office Tea Table and Atelier Team Session with prices blank"></td>
+  </tr>
+</table>
 
-English/Chinese switching works in the header. Device picker supports iPhone and Pixel 10. Menu categories, outlet search, session eligibility, preferences, quantities, form validation, request filtering and reuse are interactive.
+Screenshots show the academic prototype, including proposed products and generated concept photography. They are not screenshots of an official China service.
 
-## Source references and what they establish
+## The proposed experience
 
-1. **China mini-programme screen captures, 28 December 2023** — [FoodTalks / China Beverage News](https://www.foodtalks.cn/news/50644). Screens explicitly attributed to CHAGEE's mini-programme. Captured images are in `references/china-home-menu-2023.jpg`, `china-customisation-2023.jpg` and `china-order-status-2023.jpg`. Primary visual target for the traditional China ordering pattern: cream/navy campaign art, large ordering entries, white menu, pale category rail, product thumbnails, specification options and red actions. This is an archived interface, not proof of the exact current China screen.
-2. **Official international app screenshots, accessed 25 December 2026** — [CHAGEE App Store listing, TEA EXPLORER PTE. LTD.](https://apps.apple.com/sg/app/chagee/id6502439682). Supports the white/cream surfaces, product campaign imagery, red brand icon, pickup/delivery shortcuts and four-tab Home/Menu/Orders/Me shell. These screenshots concern the international app, not a claim that China has identical screens. Brand icon was obtained from this listing without redrawing it. Captured references are in `references/official-sg-home-2026.webp` and `official-sg-membership-2026.webp`.
-3. **China service capability context** — [CHAGEE China privacy policy](https://h5-cn.chagee.com/agreement?type=0). Describes ordering, order management, invoicing and reservation/group-order contexts. This supports existing capability context only. It does not establish that the proposed Atelier or managed recurring corporate service already exists.
-4. **International ordering help** — [CHAGEE Singapore help centre](https://chageesingapore.zendesk.com/hc/en-us/articles/14588900562447-How-do-I-place-an-order-on-the-CHAGEE-APP). Supporting description of store selection and ordering; not a China visual reference.
+### Atelier: tea, waffles and Geelato
 
-The requested Google search was inspected and used to locate the official listing. AI search summaries and unrelated fan mockups were not treated as source visual truth. Tencent's public retail case-study PDF was identified but could not be captured reliably, so it is not relied on for visual-fidelity claims.
+Atelier brings a dine-in tea-and-dessert experience into selected existing outlets, while retaining the everyday ordering journeys.
 
-## Existing versus proposed
+| Offering | Proposed contents |
+| --- | --- |
+| **Tea Pairing Plate** | One tea-infused waffle, one Geelato tasting portion and one selected tea. |
+| **Tea Discovery Board for Two** | One sharing waffle, two Geelato tasting portions and two selected teas. |
+| **Tea to Dessert Session** | An optional 30-minute guided tasting and waffle-finishing experience. |
 
-Existing foundations: CHAGEE branding, tea/selected-store Geelato platform, digital ordering patterns, outlet selection and order records. Traditional visual language is retained; the added journeys, package configuration and corporate service states are proposed.
+Customers can choose a sample outlet, customise the available pairing preferences, set quantities, select a date and time, and review or edit the visit details. Pairings are counted as pairings; guided sessions are counted as guests. Suitable sample outlets are filtered for the hosted session.
 
-Proposed offerings match the approved deck:
+Saving adds an **unconfirmed demo visit request** to Orders. It does not reserve a table, verify availability or take payment.
 
-- **Tea Pairing Plate:** one tea-infused waffle, one Geelato tasting portion, one selected tea.
-- **Tea Discovery Board for Two:** one sharing waffle, two Geelato tasting portions, two selected teas.
-- **Tea to Dessert Session:** optional 30-minute guided tasting and waffle-finishing concept.
-- **Meeting Tea Box:** selected tea, sweet/savoury bites, individual packaging and scheduled handover.
-- **Office Tea Table:** attendee-matched tea, shared refreshments, a delivery window, separately agreed setup.
-- **Atelier Team Session:** hosted at a suitable outlet, with agreed menu, headcount, time and service.
+### Corporate: meeting and workplace refreshments
 
-Recipes, flavour choices, serving specifications, supplier arrangements, capacities and availability are illustrative proposal details. Shanghai district names are sample catchments, not confirmed participating stores or a new rollout decision. Form default headcount and available dates/times are demonstration data, not demand evidence. Limits on quantities are UI demo limits, not CHAGEE operating standards.
+Corporate gives organisers a structured way to describe a meeting, office tea break or hosted team occasion.
 
-The new food images are generated photographic concept assets, not official product photographs. Prompts/provenance for the Atelier pairings are stored with the assets. No real user data, analytics, authentication, payment, API integration or live availability has been added.
+| Package | Proposed contents |
+| --- | --- |
+| **Meeting Tea Box** | Selected tea beverages, sweet/savoury light bites, individual attendee packaging and scheduled handover. |
+| **Office Tea Table** | Attendee-matched tea and shared refreshments, with a requested delivery window and separately agreed setup. |
+| **Atelier Team Session** | A hosted outlet experience with an agreed menu, headcount, time and service. |
 
-## Files and checks
+Organisers can enter event requirements, attendee numbers, contact details, dietary needs, invoice preferences and one-off or recurring frequency. They can change packages and edit the review without losing the entered details. **Use a sample event** provides fictional information for a quick demonstration.
 
-- App-specific implementation: `src/Prototype.tsx`, `src/prototype.css`.
-- Reference captures: `references/`.
-- Screen captures and comparisons: `qa/`.
-- Design review: `design-qa.md`.
-- Runtime integrity: `npm run check:runtime`.
-- Production compile: `npm run build`.
-- Hosting package checks: `npm run test:sites`.
+Saving adds an **unconfirmed demo enquiry** to Orders. The prototype does not send an enquiry, issue a quotation, activate a subscription or allocate a fulfilment outlet. Menus, capacity, dietary requirements and delivery or hosting arrangements would require confirmation.
 
-The supplied mobile runtime is preserved, including both device frames, live status bar, simulated keyboard and home/navigation indicators.
+### The shared app
 
-## Usability refinement
+- **Pickup and Delivery:** Browse sample tea, bakery, cake and merchandise selections; customise drinks and quantities. Delivery starts with a fictional China address selector.
+- **Geelato discovery:** Explore sample participating outlets rather than add a takeaway Geelato order.
+- **Orders:** Filter Pickup, Delivery, Atelier and Corporate records; open saved details and plan a similar visit or event.
+- **Me:** View the reference-inspired membership layout and sample benefits, open My Orders, and switch between English and Chinese.
+- **Device preview:** Switch between iPhone and Pixel 10, with a simulated mobile keyboard and device navigation.
 
-The current version retains the approved colours, layout and imagery, with 44px option/quantity/header targets, a clearer official-icon lockup that returns home, explicit Customise actions, three-step journey progress, a fixed Plan visit action, field-specific corporate validation, keyboard-safe error guidance, session-outlet recovery and more informative saved requests. Prices remain blank. See design-qa.md and deliverables/CHAGEE-Refined-Interactions.jpg for the checked changes.
+The interface follows the user-supplied Singapore app references, with fictional China locations and account details. The proposed journeys extend that visual language; they do not represent CHAGEE's current China app.
 
+## Try the demo
 
+**Atelier walkthrough**
 
-## Latest version — supplied Singapore app references, China scope
+1. Open **Atelier** from Home or the Menu service tabs.
+2. Choose a pairing, or switch to **Tea session** for the guided experience.
+3. Select a sample outlet, customise the available preferences and set the quantity.
+4. Choose a date and time, review the details, and try editing a selection.
+5. Save the demo request, then open it under **Orders → Atelier**.
 
-The eight screenshots supplied by the user are now the visual source of truth (`references/user-sg-2026`). Home, Menu, Orders and Me follow that app structure. Pickup/Delivery and the four utility shortcuts are preserved, with Atelier/Corporate immediately beneath them. The Menu has Pickup, Delivery, Atelier and Corporate service tabs. History filters include both proposed services. Me retains the supplied membership/rewards/account layout, with fictional China account details.
+**Corporate walkthrough**
 
-Source screenshot artwork is used directly for illustrated buttons, utilities, navigation/product assets and membership visuals. The warm-brown Home campaign was adapted with built-in image_gen; its full prompt and provenance are in `public/assets/sg-reference/china-campaign-provenance.md`. It is concept artwork, not a claim about a live China promotion. Other artwork provenance remains as previously recorded.
+1. Open **Corporate** and choose one of the three packages.
+2. Continue to event details; fill the form or choose **Use a sample event**.
+3. Set the attendees, timing, frequency and relevant requirements.
+4. Review the enquiry. Try changing the package or editing the event details.
+5. Save the demo enquiry, then open it under **Orders → Corporate**.
 
-China locations, catalogue, membership values and history are illustrative. Prices remain blank. Standard pickup/delivery, Atelier visits and corporate enquiries create local demo records only. Auxiliary rewards/settings actions display concept information. No live service, payment, personal account or backend is connected.
+Use **Me → View Rewards** to see the sample benefits panel. The bottom **Menu** button always opens a fresh Pickup menu. Reload the page to reset the demonstration and clear requests saved during that session.
 
-Current handoff files:
-- `deliverables/CHAGEE-China-App-Prototype.zip` — portable prebuilt preview and editable source.
-- `deliverables/CHAGEE-China-App-Mockups.pdf` — six screen previews.
-- `deliverables/CHAGEE-China-App-Overview.jpg` — contact sheet.
-- `design-qa.md` — source comparisons, interactions checked and limitations.
+## Commercial and financial scope
 
-The generic CHAGEE-App-Prototype.zip/PDF/overview filenames are also updated to this version. The local dev preview remains http://localhost:4188/.
+The proposal connects additional tea-and-dessert occasions and workplace orders to the use of existing outlets. The prototype demonstrates customer interactions; it does not establish incremental demand, profitability, off-peak utilisation or franchisee returns.
 
+Atelier prices, Corporate quotations and their totals remain blank pending the group's costed plan. Everyday catalogue prices are illustrative RMB amounts, not verified mainland China prices; delivery fees are excluded. Financial projections, investment requirements and rollout decisions are outside this repository's demo scope.
 
-## Complete ordering-journey refinement
+## Scope and limitations
 
-Atelier and Corporate now use the same app-style typography, flat sections, navy actions, selection feedback and summaries throughout details, forms, reviews, confirmations and saved-request details. The full approved offering contents and blank prices remain. Corporate package changes preserve filled event details; saved request specifications include the chosen preferences. These proposed checkout screens extend the supplied reference app's visual language and are not represented as official live screens.
+- No live orders, reservations, enquiries, payments, contracts or subscriptions are created.
+- Requests are held in memory and clear on refresh; there is no backend, authentication or account synchronisation.
+- Outlets, capacities, dates, times, membership values and order history are demonstration data.
+- Singapore reference products and partnerships are not evidence of mainland China availability.
+- No live inventory, delivery routing, corporate account management or capacity-based order allocation is connected.
+- Membership cards, balances and banners are informational. Selected auxiliary controls show a short demo-unavailable notice.
+- No customer study or production experiment validates the proposed commercial outcomes.
 
-The screen PDF now has six pages with eighteen views of the shell and both journeys. `deliverables/CHAGEE-Ordering-Journeys.jpg` provides a compact six-screen overview. The source ZIP and generic aliases have been updated. Detailed comparison and interaction evidence is in `qa/journey-consistency/` and `design-qa.md`.
+## Implementation and credits
 
-### Homepage cleanup
+Built with React, TypeScript and Vite, using the bundled Product Design mobile-preview starter. App-specific screens and styles sit alongside the preserved device, scrolling, keyboard and navigation runtime. Vercel hosts the static frontend, with the project connected to this GitHub repository.
 
-Atelier/Corporate sit directly under Pickup/Delivery. Three lower banners and the membership counters are display-only. The four utility buttons show a demo-unavailable panel. CHA Master opens Me; redundant QR shortcut removed. Cakes & Pastries is restored as an outlet-dependent menu category; individual bakery SKUs and prices are not supplied in this demo. See qa/home-cleanup for comparison and verification captures.
+AI tools assisted with implementation and concept imagery. Feature choices and refinements were directed and reviewed through the student project. CHAGEE names, branding and reference artwork remain the property of their respective owners. The waffle, dessert and corporate spread photographs are generated illustrations of the proposed offerings.
 
-### Menu refinement
+<details>
+<summary>Visual references and source notes</summary>
 
-Bottom Menu always resets to Pickup. Direct service shortcuts retain their chosen service. Milk Tea and Brewed Tea each have three sample selections. Additional brewed variants are illustrative, reuse the supplied serving photo, and are not a verified China menu. Geelato and Cakes & Pastries link to the unchanged sample outlet selector through Explore Outlets. All prices remain blank. QA evidence: qa/menu-cleanup.
+- **User-supplied Singapore app screenshots:** The main visual references for Home, the menu/category rail, order history and membership layout. Screenshot-derived artwork used by the app is in `public/assets/sg-reference/`.
+- **[Official CHAGEE Singapore App Store listing](https://apps.apple.com/sg/app/chagee/id6502439682):** Supporting international app and brand-icon reference. It does not establish China feature availability.
+- **[FoodTalks / China Beverage News](https://www.foodtalks.cn/news/50644):** Archived China mini-programme screen references from 2023, used during early research rather than presented as the current China interface.
+- **[CHAGEE China privacy policy](https://h5-cn.chagee.com/agreement?type=0):** Supporting context for digital service categories, not evidence that the proposed Atelier or managed Corporate service exists.
+- **[CHAGEE Singapore ordering help](https://chageesingapore.zendesk.com/hc/en-us/articles/14588900562447-How-do-I-place-an-order-on-the-CHAGEE-APP):** Supporting international ordering-flow reference.
+- **Generated assets:** See the [Atelier asset notes](public/assets/concepts/atelier-asset-provenance.md) and [Home campaign notes](public/assets/sg-reference/china-campaign-provenance.md). These record concept-art provenance, not live CHAGEE products or campaigns.
 
-### Latest everyday catalogue and delivery update
+</details>
 
-This supersedes previous blanket blank-price notes: everyday milk tea, brewed tea, Cake, Bakery and Merchandise now display sample RMB prices, as requested. Atelier and Corporate prices remain blank. See `references/sample-china-prices.md` for evidence and the distinction between observed price bands and illustrative amounts. The Singapore assortment is visual/demo content, not a verified China SKU list. The six fully visible bakery items are included; no partially hidden seventh product was reconstructed.
+## Run locally
 
-Delivery from Home or the service tab first opens Select Delivery Address. A fictional China sample replaces the user's private Singapore details. Address selection, addition and editing remain in-memory demo actions. Product quantities calculate sample item subtotals, including saved records; delivery fees are excluded. The source address screenshot is not copied into the project or archive. Geelato continues to link to sample participating outlets.
+Use Node.js 24 and npm. From the repository root:
 
-QA captures and comparisons are in `qa/catalogue-delivery`. No payment, public deployment or backend was added.
+```sh
+npm ci
+npm run dev -- --host 127.0.0.1 --port 4188 --strictPort
+```
 
-### Final Cake / Geelato polish
+Open `http://127.0.0.1:4188/`. No API keys, accounts or environment variables are required.
 
-Smaller centred Cake/Geelato icons; Geelato now follows Cake and precedes Merchandise. Its section is text-only, with Selected Outlets, Not available for pickup and Explore Outlets. QA evidence: qa/geelato-polish. Delivery and tea customisations are unchanged.
+```sh
+npm run check:runtime
+npm run build
+npm run test:sites
+```
 
-### Atelier refinement
+The static frontend builds to `dist/client`. The build also prepares the starter's optional Sites worker output. Vercel uses `npm run build` and serves `dist/client`, as defined in [vercel.json](vercel.json).
 
-Atelier now uses Pickup-style product rows, compact product introductions and fixed next/review/save actions. Existing pairings and guided experience are preserved; prices remain blank. Review edits return directly to review, and outlet changes return to the current ordering step. Guided sessions count guests and filter suitable sample outlets. English/Chinese, iPhone/Pixel, validation, saving and edit continuity were checked. Corporate awaits its separate refinement.
+## Repository contents
 
-Evidence: `qa/atelier-refinement`; preview: `deliverables/CHAGEE-Atelier-Journey.jpg`.
-
-### Corporate refinement
-
-Corporate now follows the compact Pickup/Delivery/Atelier style. All packages is the default view, with the three existing filters retained. Meeting Tea Box, Office Tea Table and Atelier Team Session keep their existing inclusions and blank prices. Package introductions are compact; the event form is grouped in flat sections with fixed Review/Save actions. Package changes preserve data and return to the calling screen; event/contact edits return to review. Header location is an illustrative service area, not a confirmed fulfilment outlet. Saving creates only an in-memory demo enquiry.
-
-QA: `qa/corporate-refinement`; preview: `deliverables/CHAGEE-Corporate-Journey.jpg`. English/Chinese, iPhone/Pixel, validation, package changes, edits, saving and saved details were checked. Pickup and Atelier retain their approved layouts.
-
-
-### Unified order history
-
-All four services now share history cards and sectioned details, with accurate service labels, quantities and unconfirmed proposed-service status. Sample Atelier/Corporate requests are included for immediate review; their totals and quotations remain blank. New everyday orders save the current creation date and fictional delivery-address/contact snapshot. History filters stay selected on return. See `deliverables/CHAGEE-Order-History.jpg` and `qa/history-refinement/`. All records remain in-memory demonstrations and clear on refresh.
-
-### Me page cleanup
-
-The reference membership layout remains, with tighter proportions, complete reward labels and fictional China details. My Orders and language switching work. View Rewards opens a read-only sample benefits panel with the displayed membership, balances and four example benefit types. The membership card, balance tiles, gift banner and individual reward icons are informational, with no placeholder pop-ups. Settings, notifications, membership QR and Help Centre retain the short unavailable notice; Home utilities share that notice. There is no redemption or live rewards account. Developer-only links are removed; refreshing resets the local demonstration. See `deliverables/CHAGEE-Me-Page.jpg`, `qa/me-refinement/` and the latest `qa/me-benefits/`.
-
-### Final app walkthrough
-
-Checked Home, all everyday categories, Pickup, Delivery address add/edit, Atelier booking/edit/save, Corporate validation/package changes/edit/save, history and Me in the local browser. Fixed Pickup selection not carrying into the header/record, isolated it from Atelier, and corrected fixed-footer submissions so required-field errors appear on the visible edit form. Added Back to Enquiry during package changes, matched everyday option controls and quantity wording, and routed saved confirmations to the matching history filter. No live service or proposed-service price was added. Evidence: `qa/final-walkthrough/`; overview: `deliverables/CHAGEE-Final-Walkthrough.jpg`.
+- `src/`: app screens, styles and mobile-preview runtime.
+- `public/assets/`: device assets, reference artwork and concept photography.
+- `docs/images/`: prototype screenshots used in this README.
+- `scripts/` and `mobile-runtime.lock.json`: runtime integrity and build preparation.
+- `tests/`: mobile-runtime fixtures and hosting checks.
+- `worker/` and `.openai/hosting.json`: optional Sites hosting inputs retained from the starter.
+- [AGENTS.md](AGENTS.md): project conventions and runtime safeguards.
