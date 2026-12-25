@@ -1,0 +1,16 @@
+/*
+!/.npmrc
+!/.openai/
+/.openai/*
+!/.openai/hosting.json
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/vercel.json
+!/mobile-runtime.lock.json
+!/src/
+!/public/
+!/scripts/
+!/worker/
