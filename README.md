@@ -2,7 +2,7 @@
 
 A student consulting project and interactive prototype exploring two proposed additions to CHAGEE's China customer experience: tea-and-dessert visits at selected outlets, and coordinated refreshments for businesses. Both sit alongside the familiar Pickup, Delivery, Orders and Me journeys.
 
-[Explore the live demo](https://et5003-chagee-app-prototype.vercel.app) · [Guided Atelier demo](https://et5003-chagee-app-prototype.vercel.app/atelier-demo) · [Demo walkthrough](#try-the-demo)
+[Explore the live demo](https://et5003-chagee-app-prototype.vercel.app) · [Guided Atelier demo](https://et5003-chagee-app-prototype.vercel.app/atelier-demo) · [Guided Corporate demo](https://et5003-chagee-app-prototype.vercel.app/corporate-demo) · [Demo walkthrough](#try-the-demo)
 
 Independent academic project for NTU's ET5003 module. This project is not commissioned, endorsed or operated by CHAGEE.
 
@@ -73,7 +73,7 @@ The interface follows the user-supplied Singapore app references, with fictional
 
 ## Try the demo
 
-The main `/` app opens normally without a guide. The separate `/atelier-demo` presentation link opens the same Home screen with a small guide pointing to ATELIER. Close it or choose a service to dismiss it for that tab's session. It does not alter the main demo, add a booking or preselect a package. Existing direct journey links remain available for compatibility.
+The main `/` app opens normally without a guide. The separate `/atelier-demo` presentation link opens the same Home screen with a small guide pointing to ATELIER. The `/corporate-demo` link points to CORPORATE and suggests Meeting Tea Box. Close a guide or choose a service to dismiss it for that tab's session. Each guide has its own dismissal key, so dismissing one does not dismiss the other. Neither alters the main demo, creates a booking or sends an enquiry, or preselects a package. Existing direct journey links remain available for compatibility.
 
 **Atelier walkthrough**
 

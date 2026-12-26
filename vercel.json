@@ -3,6 +3,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist/client",
   "rewrites": [
-    { "source": "/atelier-demo", "destination": "/index.html" }
+    { "source": "/atelier-demo", "destination": "/index.html" },
+    { "source": "/corporate-demo", "destination": "/index.html" }
   ]
 }

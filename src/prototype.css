@@ -637,9 +637,10 @@
 /* Only the five proposed-service category rail icons use these native outlines. */
 .reference-categories .menu-category-glyph{width:26px;height:26px;flex-shrink:0;color:#26384b;display:block}
 
-/* Presentation-only coachmark: rendered solely on the /atelier-demo entry. */
+/* Presentation-only coachmark: rendered solely on its exact guided entry. */
 .sg-home .new-feature-shortcuts>.home-atelier-guide{position:absolute;bottom:calc(100% + 8px);left:6px;right:6px;z-index:5;padding:12px 43px 12px 13px;background:#fffaf1;border:1px solid #d7c9b7;box-shadow:0 3px 12px #071f3c12;border-radius:4px;text-align:left}
 .sg-home .new-feature-shortcuts>.home-atelier-guide:after{content:'';position:absolute;bottom:-6px;left:23%;width:10px;height:10px;background:#fffaf1;border-right:1px solid #d7c9b7;border-bottom:1px solid #d7c9b7;transform:rotate(45deg)}
+.sg-home .new-feature-shortcuts>.home-corporate-guide:after{left:73%}
 .sg-home .new-feature-shortcuts>.home-atelier-guide>strong{font-size:13px;line-height:1.3;letter-spacing:0;color:#071f3c}
 .sg-home .home-atelier-guide>p{font-size:11px;line-height:1.5;color:#5d6064;margin-top:5px}
 .sg-home .home-atelier-guide>.guide-close{position:absolute;right:0;top:0;width:44px;height:44px;display:grid;place-items:center;padding:0!important;color:#686461}
