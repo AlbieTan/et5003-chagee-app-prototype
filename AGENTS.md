@@ -137,3 +137,7 @@ Pickup selection is independent of Atelier selection and must appear in the Pick
 ## Corporate food and packaging scope
 
 Meeting Tea Box uses corporate-meeting-box.png, showing individual attendee packs with tea, cake and a cookie. Office Tea Table uses corporate-office-table.png, showing shared platters of cakes, cookies and matcha tarts. Match the cake/bakery reference assortment; no sandwiches, savoury dishes or expanded meal offering. Corporate copy says cakes and baked goods in both languages. All package imagery is read from packages[id].image, including menus, detail/form/review summaries, confirmations, history and saved record details. Corporate Home/entry imagery uses the shared table. Atelier Team Session retains its existing tea-and-waffle concept image. Prices remain blank; generated photos are illustrative, not evidence of actual China SKU availability or approved packaging.
+
+## Isolated presentation guide
+
+Only the exact /atelier-demo path (with an optional trailing slash) may render the Home Atelier coachmark and target highlight. The main / demo, existing query-based journey entries and all other paths must stay unchanged. The guide points to the actual ATELIER shortcut and asks visitors to choose Tea Discovery Board for Two. Close or choose any service to dismiss it; dismissal uses a slug-specific sessionStorage key. Keep navigation manual, the Home layout intact, and all prices blank. The Vercel rewrite serves index.html for /atelier-demo. Do not enable presentation guides globally or add a Corporate guide unless requested.
