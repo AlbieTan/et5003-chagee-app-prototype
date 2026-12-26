@@ -128,4 +128,10 @@ Atelier and Corporate use the refined v2 transparent PNG emblems in public/asset
 
 ## Final walkthrough safeguards
 
+## Proposed-service menu category glyphs
+
+Only Atelier Pairings/Tea session and Corporate Meetings/Office tea/Team sessions use MenuCategoryGlyph, a coordinated native SVG family with fine navy strokes and a small C on the tea vessel or box. Pairings combines tea and a waffle; Tea session uses a gaiwan and tea leaves; Meetings uses a handled tea box; Office tea uses a two-cup tray; Team sessions uses people around a tea table. Keep the labels, layout, selection rules, corporate All packages icon, everyday categories and Home artwork unchanged.
+
+## Final walkthrough safeguards
+
 Pickup selection is independent of Atelier selection and must appear in the Pickup header and saved record. Geelato outlet discovery must not change either selection. Each FlowScreen owns a unique form ID shared through RouteFormContext with its fixed footer; never bind footer actions to a repeated static form ID because earlier screens remain mounted. Address field IDs use their screen form ID too. Corporate package changes include Back to Enquiry, preserve data and return to the caller. Saved Atelier/Corporate confirmation Back and View Order History open their matching history filter rather than a previously submitted form. Atelier quantity summaries use pairing/guest units without an extra multiplication sign. Everyday choice/quantity controls follow the approved navy/red journey language. Keep the current approved Home, Me, offerings, assets and blank proposed-service prices.
