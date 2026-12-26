@@ -14,6 +14,32 @@ The prototype supports the group's opportunity case and business proposal for CH
 
 The concept explores whether existing outlets could serve additional consumption occasions. More spending per visit, recurring corporate demand and improved use of store capacity are proposed business outcomes, not measured results from this demo.
 
+## Guided presentation demos
+
+Open a link or scan its QR code to start on Home with a guide pointing to the relevant service.
+
+<table>
+  <tr>
+    <th>Atelier</th>
+    <th>Corporate</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://et5003-chagee-app-prototype.vercel.app/atelier-demo"><img src="docs/qr-codes/atelier-demo.png" width="220" alt="Scan to open the guided Atelier demo on the homepage"></a></td>
+    <td align="center"><a href="https://et5003-chagee-app-prototype.vercel.app/corporate-demo"><img src="docs/qr-codes/corporate-demo.png" width="220" alt="Scan to open the guided Corporate demo on the homepage"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://et5003-chagee-app-prototype.vercel.app/atelier-demo">Open /atelier-demo</a><br>Home → ATELIER → Tea Discovery Board for Two</td>
+    <td><a href="https://et5003-chagee-app-prototype.vercel.app/corporate-demo">Open /corporate-demo</a><br>Home → CORPORATE → Meeting Tea Box</td>
+  </tr>
+</table>
+
+**Files for your slides**
+
+- **Atelier:** [High-resolution QR PNG](docs/qr-codes/atelier-demo.png) · [Vector QR SVG](docs/qr-codes/atelier-demo.svg) · [Slide-ready QR panel](docs/qr-codes/atelier-slide-panel.png)
+- **Corporate:** [High-resolution QR PNG](docs/qr-codes/corporate-demo.png) · [Vector QR SVG](docs/qr-codes/corporate-demo.svg) · [Slide-ready QR panel](docs/qr-codes/corporate-slide-panel.png)
+
+The [main app demo](https://et5003-chagee-app-prototype.vercel.app/) opens normally without a guide. Each guided link shows only its own prompt; close it or choose a service to dismiss it for that tab's session. Dismissing one guide does not dismiss the other. Navigation stays manual and no package is preselected. Atelier prices and Corporate quotations remain blank; this demo creates no real bookings, enquiries or payments.
+
 ## Prototype snapshots
 
 <table>
@@ -73,7 +99,7 @@ The interface follows the user-supplied Singapore app references, with fictional
 
 ## Try the demo
 
-The main `/` app opens normally without a guide. The separate `/atelier-demo` presentation link opens the same Home screen with a small guide pointing to ATELIER. The `/corporate-demo` link points to CORPORATE and suggests Meeting Tea Box. Close a guide or choose a service to dismiss it for that tab's session. Each guide has its own dismissal key, so dismissing one does not dismiss the other. Neither alters the main demo, creates a booking or sends an enquiry, or preselects a package. Existing direct journey links remain available for compatibility.
+Use the [guided presentation links and QR codes](#guided-presentation-demos) above, or explore the main app freely. Existing direct journey links remain available for compatibility.
 
 **Atelier walkthrough**
 
@@ -151,6 +177,7 @@ The static frontend builds to `dist/client`. The build also prepares the starter
 - `src/`: app screens, styles and mobile-preview runtime.
 - `public/assets/`: device assets, reference artwork and concept photography.
 - `docs/images/`: prototype screenshots used in this README.
+- `docs/qr-codes/`: verified Atelier and Corporate QR codes, vector versions and slide-ready panels.
 - `scripts/` and `mobile-runtime.lock.json`: runtime integrity and build preparation.
 - `tests/`: mobile-runtime fixtures and hosting checks.
 - `worker/` and `.openai/hosting.json`: optional Sites hosting inputs retained from the starter.
