@@ -53,8 +53,8 @@ Corporate gives organisers a structured way to describe a meeting, office tea br
 
 | Package | Proposed contents |
 | --- | --- |
-| **Meeting Tea Box** | Selected tea beverages, sweet/savoury light bites, individual attendee packaging and scheduled handover. |
-| **Office Tea Table** | Attendee-matched tea and shared refreshments, with a requested delivery window and separately agreed setup. |
+| **Meeting Tea Box** | Selected tea beverages, cakes and baked goods in individual attendee packs, with scheduled handover. |
+| **Office Tea Table** | Attendee-matched tea with shared cake and bakery platters, a requested delivery window and separately agreed setup. |
 | **Atelier Team Session** | A hosted outlet experience with an agreed menu, headcount, time and service. |
 
 Organisers can enter event requirements, attendee numbers, contact details, dietary needs, invoice preferences and one-off or recurring frequency. They can change packages and edit the review without losing the entered details. **Use a sample event** provides fictional information for a quick demonstration.
