@@ -124,7 +124,7 @@ Preserve the supplied reference's profile, black/gold CHA Master card, four rewa
 
 ## Illustrated homepage service identities
 
-Atelier and Corporate use the coordinated generated transparent PNG emblems in public/assets/brand/service-emblems/, styled to match the supplied Pickup/Delivery illustrations. Atelier depicts tea, a waffle and Geelato; Corporate depicts shared tea and refreshments. Show each below Pickup/Delivery with a tan NEW capsule at its upper-right, keeping the four utility shortcuts below. Keep text outside the artwork for English/Chinese use. Treat these as proposed academic service identities, not official CHAGEE logos. Preserve existing navigation, offerings and blank proposed-service prices. The PNG masters are also intended for the team's slides.
+Atelier and Corporate use the refined v2 transparent PNG emblems in public/assets/brand/service-emblems/, with flatter fills, simplified forms and consistent dark contours matched to the supplied Pickup/Delivery illustrations. Atelier depicts tea, a waffle and Geelato; Corporate depicts shared tea and refreshments. Use ATELIER and CORPORATE in full capitals without subtitles (retain the Chinese Corporate label when switching language). Match Pickup/Delivery's 17px brown labels and compact 120px art boxes. Reuse the actual Delivery NEW badge through SourceCrop, not an approximate CSS capsule. The second row has the same 54px short centre divider as the first row; never a full-height border. Keep the four utility shortcuts below. Treat these as proposed academic service identities, not official CHAGEE logos. Preserve existing navigation, offerings and blank proposed-service prices. The PNG masters are also intended for the team's slides.
 
 ## Final walkthrough safeguards
 
