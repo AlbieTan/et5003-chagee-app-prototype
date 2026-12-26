@@ -126,8 +126,6 @@ Preserve the supplied reference's profile, black/gold CHA Master card, four rewa
 
 Atelier and Corporate use the refined v2 transparent PNG emblems in public/assets/brand/service-emblems/, with flatter fills, simplified forms and consistent dark contours matched to the supplied Pickup/Delivery illustrations. Atelier depicts tea, a waffle and Geelato; Corporate depicts shared tea and refreshments. Use ATELIER and CORPORATE in full capitals without subtitles (retain the Chinese Corporate label when switching language). Match Pickup/Delivery's 17px brown labels and compact 120px art boxes. Reuse the actual Delivery NEW badge through SourceCrop, not an approximate CSS capsule. The second row has the same 54px short centre divider as the first row; never a full-height border. Keep the four utility shortcuts below. Treat these as proposed academic service identities, not official CHAGEE logos. Preserve existing navigation, offerings and blank proposed-service prices. The PNG masters are also intended for the team's slides.
 
-## Final walkthrough safeguards
-
 ## Proposed-service menu category glyphs
 
 Only Atelier Pairings/Tea session and Corporate Meetings/Office tea/Team sessions use MenuCategoryGlyph, a coordinated native SVG family with fine navy strokes and a small C on the tea vessel or box. Pairings combines tea and a waffle; Tea session uses a gaiwan and tea leaves; Meetings uses a handled tea box; Office tea uses a two-cup tray; Team sessions uses people around a tea table. Keep the labels, layout, selection rules, corporate All packages icon, everyday categories and Home artwork unchanged.
