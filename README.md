@@ -18,18 +18,18 @@ The concept explores whether existing outlets could serve additional consumption
 
 <table>
   <tr>
-    <th>Shared home</th>
     <th>Atelier pairings</th>
     <th>Corporate packages</th>
   </tr>
   <tr>
-    <td><img src="docs/images/home.png" width="240" alt="CHAGEE concept home with Pickup, Delivery, Atelier and Corporate entry points"></td>
     <td><img src="docs/images/atelier-menu.png" width="240" alt="Atelier menu showing the Tea Pairing Plate and Tea Discovery Board for Two with prices blank"></td>
     <td><img src="docs/images/corporate-packages.png" width="240" alt="Corporate menu showing Meeting Tea Box, Office Tea Table and Atelier Team Session with prices blank"></td>
   </tr>
 </table>
 
 Screenshots show the academic prototype, including proposed products and generated concept photography. They are not screenshots of an official China service.
+
+The [updated homepage preview](docs/images/home-emblems.jpg) shows the illustrated Atelier and Corporate shortcuts with NEW tags. Transparent artwork, a separate NEW badge and slide-use notes are available in the [service emblem kit](public/assets/brand/service-emblems/ASSET-NOTES.md).
 
 ## The proposed experience
 

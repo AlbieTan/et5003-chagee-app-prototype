@@ -623,3 +623,12 @@
 .tea-order-sheet .stepper button:last-child{background:#071f3c!important;border-color:#071f3c!important;color:#fff}
 .tea-order-sheet .stepper button:disabled{opacity:.35}
 .tea-order-sheet .primary-button{text-transform:uppercase;font:650 12px Arial,"Microsoft YaHei",sans-serif;letter-spacing:.35px;border-radius:0}
+
+/* Illustrated service identities, paired with the existing Pickup/Delivery art. */
+.sg-home .new-feature-shortcuts{gap:0;padding:13px 0 15px}
+.sg-home .new-feature-shortcuts>button{flex-direction:column;justify-content:flex-start;gap:5px;min-height:145px;text-align:center;padding:0 6px!important}
+.sg-home .new-feature-shortcuts>button+button{padding-left:6px!important;border-left:1px solid #eee}
+.sg-home .new-feature-shortcuts .home-service-emblem{width:100px;height:100px;max-width:100%;object-fit:contain;flex-shrink:0}
+.sg-home .new-feature-shortcuts strong{font-size:15px;font-weight:700;letter-spacing:.35px;color:#5d382b}
+.sg-home .new-feature-shortcuts small{max-width:145px;font-size:9px!important;line-height:1.35;margin-top:3px}
+.sg-home .new-feature-shortcuts .new-tag{top:2px;right:calc(50% - 62px);padding:3px 8px;border-radius:10px;background:#d5ad89;color:#fff;font-size:10px;font-weight:700;line-height:1.2;letter-spacing:.25px}
