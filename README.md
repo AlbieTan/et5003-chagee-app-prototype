@@ -1,4 +1,4 @@
-# CHAGEE Atelier + Corporate
+# CHAGEE Atelier & Corporate Prototype
 
 A student consulting project and interactive prototype exploring two proposed additions to CHAGEE's China customer experience: tea-and-dessert visits at selected outlets, and coordinated refreshments for businesses. Both sit alongside the familiar Pickup, Delivery, Orders and Me journeys.
 
