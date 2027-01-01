@@ -8,11 +8,21 @@ Independent academic project for NTU's ET5003 module. This project is not commis
 
 **Status:** Working interactive prototype, published on Vercel. Atelier prices and Corporate quotations are intentionally blank.
 
+[My contribution](#my-contribution) · [Why extend the existing app](#design-decisions)
+
 ## Project focus
 
 The prototype supports the group's opportunity case and business proposal for CHAGEE China. It makes the proposed customer journeys tangible: how someone could discover a tea-and-dessert pairing, plan an outlet visit, or specify refreshments for a workplace event.
 
 The concept explores whether existing outlets could serve additional consumption occasions. More spending per visit, recurring corporate demand and improved use of store capacity are proposed business outcomes, not measured results from this demo.
+
+## My contribution
+
+I shaped the prototype's user journeys and feature priorities, then developed and refined the interface with AI assistance. My work turned the proposed Atelier and Corporate services into demo flows for the group's presentation. The wider consulting analysis and proposal were group work.
+
+## Design decisions
+
+**Extending the existing ordering experience.** Atelier and Corporate sit alongside Pickup and Delivery and share the same order-history structure. I kept these journeys within the app's existing navigation so the group could demonstrate the proposed services as additions to the customer experience.
 
 ## Guided presentation demos
 
